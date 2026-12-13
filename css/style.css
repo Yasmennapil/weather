@@ -91,7 +91,7 @@ html, body {
 }
 
 
-@media (max-width: 1399.98px) {
+@media (max-width: 1799.98px)  {
   .cards-section .row,
   #rowBody { display: block !important; }
 
