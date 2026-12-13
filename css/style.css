@@ -66,7 +66,29 @@ color: #ca9b74;
 
 .weather-card { height: 100%; background-repeat: no-repeat !important; }
 .cards-section { margin-top: 3rem !important; }
-#All { height: auto !important; min-height: 100vh; }
+#All {
+  height: auto !important;
+  min-height: 100vh;
+  overflow: visible !important;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background: #1c2a30;
+}
+
+.cards-section > .row,
+#rowBody {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  --bs-gutter-x: 0 !important;
+}
 
 
 @media (max-width: 1399.98px) {
