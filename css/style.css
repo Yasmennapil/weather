@@ -1,81 +1,10 @@
 *{
-box-sizing: border-box;
-list-style: none;
-text-decoration: none;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
 }
 
-.navbar{
-background-color: #ffffff8a;
-}
- 
-#color{
-color:#000000de;
-}
-
-.navcl{
-  background-color: rgba(75, 117, 126, 0.562);
-}
-
-.nav-link:hover {
-  background-color: rgb(76, 123, 132);
-  color: #fff;
-}
-
-
-#All{
-background: linear-gradient(rgba(0, 0, 0, 0.57), rgba(0, 0, 0, 0.57)),url("../img/The\ Maiden\'s\ Tower\ .jpg");
-background-position: center;
-background-size:  cover ;
-height: 100vh;
-overflow: auto;
-padding-top: 40px;
-padding-bottom: 40px;
-}
-
-
-.weather-card {
-  border-radius: 30px;
-  min-height: 380px;
-}
-
-.weather-card img {
-
-  width: 80px;
-}
-
-
-.Findcolor{
-      background-color: rgba(75, 117, 126, 0.788);
-
-}
-
-.Findcolor:hover{
- background-color: rgb(76, 123, 132);
-  color: #fff;
-}
-
-.foot{
-  background-color:rgba(75, 117, 126, 0.788);
-}
-
-
-.facolor{
-color: #ca9b74;
-}
-
-
-.weather-card { height: 100%; background-repeat: no-repeat !important; }
-.cards-section { margin-top: 3rem !important; }
-#All {
-  height: auto !important;
-  min-height: 100vh;
-  overflow: visible !important;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-
-html, body {
+html, body{
   margin: 0;
   padding: 0;
   width: 100%;
@@ -83,32 +12,122 @@ html, body {
   background: #1c2a30;
 }
 
+.navbar{
+  background-color: #ffffff8a;
+}
+
+.navbar .container{
+  flex-wrap: wrap;
+  max-width: 100%;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.navbar-nav{
+  flex-wrap: wrap;
+}
+
+.navbar .nav-link{
+  padding-left: 0.6rem;
+  padding-right: 0.6rem;
+}
+
+#color{
+  color:#000000de;
+}
+
+.navcl{
+  background-color: rgba(75, 117, 126, 0.562);
+}
+
+.nav-link:hover{
+  background-color: rgb(76, 123, 132);
+  color: #fff;
+}
+
+#All{
+  background: linear-gradient(rgba(0, 0, 0, 0.57), rgba(0, 0, 0, 0.57)), url("../img/The\ Maiden\'s\ Tower\ .jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  overflow: visible;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.cards-section{
+  margin-top: 3rem !important;
+}
+
 .cards-section > .row,
-#rowBody {
+#rowBody{
   margin-left: 0 !important;
   margin-right: 0 !important;
   --bs-gutter-x: 0 !important;
 }
 
+.weather-card{
+  border-radius: 30px;
+  min-height: 380px;
+  height: 100%;
+  background-repeat: no-repeat !important;
+}
 
-@media (max-width: 1799.98px)  {
-  .cards-section .row,
-  #rowBody { display: block !important; }
+.weather-card img{
+  width: 80px;
+}
 
-  .cards-section .col-4,
-  .cards-section .col-8,
-  #rowBody > div {
+.Findcolor{
+  background-color: rgba(75, 117, 126, 0.788);
+}
+
+.Findcolor:hover{
+  background-color: rgb(76, 123, 132);
+  color: #fff;
+}
+
+.foot{
+  background-color: rgba(75, 117, 126, 0.788);
+}
+
+.facolor{
+  color: #ca9b74;
+}
+
+
+@media (max-width: 1399.98px), (pointer: coarse){
+  html body .cards-section .row,
+  html body #rowBody{
+    display: block !important;
+  }
+
+  html body .cards-section .row > div,
+  html body #rowBody > div{
     width: 100% !important;
     max-width: 100% !important;
+    flex: none !important;
+    float: none !important;
     margin-bottom: 1.5rem;
     padding: 0 !important;
   }
 
-  .weather-card { min-height: auto; height: auto; }
-  #searchForm { width: 90% !important; }
+  .weather-card{
+    min-height: auto;
+    height: auto;
+  }
+
+  #searchForm{
+    width: 90% !important;
+  }
 }
 
-@media (max-width: 575.98px) {
-  .navbar h1 { font-size: 1.4rem; }
-  #searchForm { width: 100% !important; }
+
+@media (max-width: 575.98px){
+  .navbar h1{
+    font-size: 1.4rem;
+  }
+  #searchForm{
+    width: 100% !important;
+  }
 }
