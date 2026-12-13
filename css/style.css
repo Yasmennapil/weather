@@ -1,21 +1,15 @@
 *{
-  box-sizing: border-box;
-  list-style: none;
-  text-decoration: none;
-}
-
-body{
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+box-sizing: border-box;
+list-style: none;
+text-decoration: none;
 }
 
 .navbar{
-  background-color: #ffffff8a;
+background-color: #ffffff8a;
 }
-
+ 
 #color{
-  color:#000000de;
+color:#000000de;
 }
 
 .navcl{
@@ -27,64 +21,62 @@ body{
   color: #fff;
 }
 
+
 #All{
-  background: linear-gradient(rgba(0, 0, 0, 0.57), rgba(0, 0, 0, 0.57)), url("../img/The\ Maiden\'s\ Tower\ .jpg");
-  background-position: center;
-  background-size: cover;
-  flex: 1;
-  overflow: auto;
-  padding-top: 40px;
-  padding-bottom: 40px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+background: linear-gradient(rgba(0, 0, 0, 0.57), rgba(0, 0, 0, 0.57)),url("../img/The\ Maiden\'s\ Tower\ .jpg");
+background-position: center;
+background-size:  cover ;
+height: 100vh;
+overflow: auto;
+padding-top: 40px;
+padding-bottom: 40px;
 }
+
 
 .weather-card {
   border-radius: 30px;
   min-height: 380px;
-  background-repeat: no-repeat !important;
-  background-size: cover !important;
 }
 
 .weather-card img {
+
   width: 80px;
 }
 
-.weather-card .d-flex {
-  flex-wrap: wrap;
-  gap: 6px 14px;
-}
 
 .Findcolor{
-  background-color: rgba(75, 117, 126, 0.788);
+      background-color: rgba(75, 117, 126, 0.788);
+
 }
 
 .Findcolor:hover{
-  background-color: rgb(76, 123, 132);
+ background-color: rgb(76, 123, 132);
   color: #fff;
 }
 
 .foot{
-  background-color: rgba(75, 117, 126, 0.788);
+  background-color:rgba(75, 117, 126, 0.788);
 }
+
 
 .facolor{
-  color: #ca9b74;
+color: #ca9b74;
 }
 
-#header{
-  padding-bottom: 20px;
+.cards-section {
+  margin-top: 3rem !important;
 }
-
 
 @media (max-width: 991.98px) {
+  #All { height: auto; min-height: 100vh; }
+
   .container > .row > .col-4,
   .container > .row > .col-8 {
     flex: 0 0 100% !important;
     max-width: 100% !important;
     width: 100% !important;
   }
+
   #searchForm { width: 90% !important; }
   .weather-card { min-height: auto; height: 100%; }
 }
@@ -98,5 +90,4 @@ body{
   }
   #searchForm { width: 100% !important; }
   .navbar h1 { font-size: 1.4rem; }
-  #All { padding-top: 20px; padding-bottom: 20px; }
 }
