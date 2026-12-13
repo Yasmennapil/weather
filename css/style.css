@@ -65,8 +65,6 @@ color: #ca9b74;
 
 
 
-
-
 .cards-section{
   margin-top: 3rem !important;
 }
@@ -80,7 +78,16 @@ color: #ca9b74;
   background-repeat: no-repeat !important;
 }
 
-@media (max-width: 1199.98px) {
+@media (max-width: 1399.98px) {
+  .container > .row > .col-4,
+  .container > .row > .col-8,
+  #rowBody > .col-6 {
+    grid-column: 1 / -1 !important;
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
   #All {
     height: auto !important;
     min-height: 100vh;
