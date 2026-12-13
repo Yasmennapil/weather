@@ -80,37 +80,12 @@ color: #ca9b74;
   background-repeat: no-repeat !important;
 }
 
-/
-@media (max-width: 991.98px) {
-  
+@media (max-width: 1199.98px) {
   #All {
-    height: auto;
-    min-height: 0;
-  }
-
-  .container > .row > .col-4,
-  .container > .row > .col-8 {
-    grid-column: 1 / -1 !important;
-    flex: 0 0 100% !important;
-    max-width: 100% !important;
-    width: 100% !important;
+    height: auto !important;
+    min-height: 100vh;
   }
 
   #searchForm { width: 90% !important; }
   .weather-card { min-height: auto; height: 100%; }
-}
-
-
-@media (max-width: 575.98px) {
-
-  #rowBody > .col-6 {
-    grid-column: 1 / -1 !important;
-    flex: 0 0 100% !important;
-    max-width: 100% !important;
-    width: 100% !important;
-  }
-
-  #searchForm { width: 100% !important; }
-  .navbar h1 { font-size: 1.4rem; }
-  #All { padding-top: 20px; padding-bottom: 20px; }
 }
